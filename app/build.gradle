@@ -1,0 +1,8 @@
+plugins{id 'com.android.application'}
+android{namespace 'com.smartcity.sim'
+ compileSdk 34
+ defaultConfig{applicationId 'com.smartcity.sim'
+  minSdk 21
+  targetSdk 34
+  versionCode 1
+  versionName '1.0'}}
